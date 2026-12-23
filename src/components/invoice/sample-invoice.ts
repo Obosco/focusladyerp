@@ -10,7 +10,7 @@ export const SAMPLE_INVOICE: Invoice = {
     ],
     phone: "+91 80894 57918",
     email: "info@focuslady.in",
-    gstin: "32XXXXXXXXXXXZ5",
+    gstin: "32DMRPM3160B1ZA",
     stateCode: "32",
     stateName: "Kerala",
   },

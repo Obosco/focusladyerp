@@ -115,6 +115,7 @@ export async function exportInvoicePdf(inv: InvoiceDoc) {
   const companyLines = [
     "Near by Police Station Tanur, First Floor 22/242",
     "Kerala | +91 8089457918",
+    "GSTIN: 32DMRPM3160B1ZA",
   ];
   doc.text(companyLines, margin + 60, 70);
 
